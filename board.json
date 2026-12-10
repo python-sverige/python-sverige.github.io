@@ -28,7 +28,9 @@
             "name": "Nikita Churikov",
             "title": "Chairman",
             "photo": "images/board/Nikita.jpg",
-            "github": "https://github.com/churnikov"
+            "github": "https://github.com/churnikov",
+            "linkedin": "https://www.linkedin.com/in/churnikov/",
+            "email": "nikita@pycon.se"
         },
         {
             "name": "Anastasiia Potekhina",
@@ -41,25 +43,10 @@
             "title": "Volunteer",
             "photo": "images/board/jahanzeb.jpg"
         },
-        {
-            "name": "Carolina J. Säll",
-            "title": "Volunteer",
-            "photo": "images/board/carolina.jpg"
-        },
         { 
             "name": "Gabriela Moraes",
             "title": "CoC team",
             "photo": "images/board/gabriela.jpg"
-        },
-        {
-            "name": "Philippe Mansson-Wee",
-            "title": "Volunteer",
-            "photo": "images/board/philippe.jpg"
-        },
-        {
-            "name": "Christine Winter",
-            "title": "Volunteer",
-            "photo": "images/board/Christine.jpg"
         },
         {
             "name": "Fernanda Affonso",
